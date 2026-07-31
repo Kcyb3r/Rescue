@@ -1,0 +1,30 @@
+# RESCUE Configuration File
+# All thresholds are percentages (0-100) unless otherwise noted.
+
+[thresholds]
+ram_warn_pct       = 90.0
+ram_critical_pct   = 97.0
+ram_danger_pct     = 99.0
+prediction_horizon_s = 20
+
+[intervals]
+poll_interval_s    = 2
+escalation_delay_s = 10
+
+[weights]
+ram_footprint = 0.35
+user_active   = 0.25
+priority_tier = 0.25
+idle_time     = 0.15
+
+[priority]
+never_close = ["sshd", "Xorg", "rescue", "systemd", "dbus-daemon"]
+close_first = ["chrome", "firefox", "spotify", "slack", "discord", "electron"]
+
+[leak_detection]
+enabled             = true
+growth_threshold_pct = 50.0
+min_samples          = 10
+
+[safety]
+always_ask_before_kill = false

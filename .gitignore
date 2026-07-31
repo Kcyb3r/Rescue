@@ -1,0 +1,23 @@
+# Secrets — NEVER commit
+.git_token
+
+# Build artifacts
+build/
+rescue
+*.o
+*.a
+
+# Logs / runtime
+*.log
+gui/*.log
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

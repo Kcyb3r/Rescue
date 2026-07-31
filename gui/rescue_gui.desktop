@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=RESCUE
+Comment=Real-time Engine for System Crash and Usage Elimination
+Exec=python3 /home/arch/Music/Rescue/gui/run.py
+Icon=security-high-symbolic
+Terminal=false
+Categories=System;Monitor;
+Keywords=memory;monitor;crash;prevent;
+StartupNotify=true
